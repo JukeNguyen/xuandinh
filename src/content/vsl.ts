@@ -37,7 +37,7 @@ export const vslContent = {
 
   inside: {
     eyebrow: "Bên trong",
-    title: "The OS có gì?",
+    title: "CHARISMA CODE có gì?",
     highlightLine:
       "90 ngày · 4 Trụ Cột · 3 Giai Đoạn · Nhóm nhỏ 4–6 người · Hỏi đáp trực tiếp với người sáng lập",
     subline: "Mọi thứ cần thiết để biến điều bạn đã biết thành điều bạn thực sự làm mỗi ngày.",
@@ -70,7 +70,7 @@ export const vslContent = {
   },
 
   forYou: {
-    title: "The OS dành cho bạn nếu:",
+    title: "CHARISMA CODE dành cho bạn nếu:",
     items: [
       "Bạn đã nói “Thứ Hai tôi sẽ bắt đầu” quá nhiều lần",
       "Bạn biết mình có thể làm được nhiều hơn thế",
@@ -153,7 +153,7 @@ export const vslContent = {
       buttonSub: "Tôi chấp nhận Sự Trôi Dạt",
     },
     join: {
-      title: "Tham gia The OS",
+      title: "Tham gia CHARISMA CODE",
       items: [
         "Lời hứa với bản thân coi như đã hoàn thành.",
         "Tập theo lịch, không theo tâm trạng — cơ thể là bằng chứng đầu tiên.",
@@ -202,7 +202,7 @@ export const vslContent = {
   },
 
   ctaBanner: {
-    label: "Cài đặt The OS ngay",
+    label: "Kích hoạt CHARISMA CODE ngay",
     sub: "Bắt đầu 90 ngày cài đặt lại kỷ luật, cơ thể và sự điềm tĩnh",
   },
 
@@ -226,7 +226,7 @@ export const vslContent = {
       "Bạn đã thử những gì mà không hiệu quả",
       "Điều gì cuối cùng đã thay đổi (trình tự, môi trường, những người xung quanh)",
       "Cuộc sống của bạn bây giờ — cụ thể, có thể kiểm chứng",
-      "Vì sao bạn xây The OS",
+      "Vì sao bạn xây CHARISMA CODE",
     ],
     closing: "Đây là hệ thống sẽ cài đặt lại 90 ngày tới của bạn.",
   },

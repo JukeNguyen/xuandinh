@@ -16,7 +16,7 @@ import { buildMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   ...buildMetadata({ title: "Tham Gia", path: "/tham-gia" }),
-  // Layout gốc đã có title template "%s | The Operating System".
+  // Layout gốc đã có title template "%s | CHARISMA CODE".
   title: "Tham Gia",
 };
 
